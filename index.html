@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🌦️ Weather App</h1>
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Hyderabad">
+      <button onclick="getWeather()">Search</button>
+    </div>
+    <div id="result">
+      <h2 id="cityName">Hyderabad</h2>
+      <h1 id="temp">--°C</h1>
+      <p id="desc">Enter a city to see weather</p>
+      <p id="details"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
